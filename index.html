@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width: device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffde57;
+            text-align: center;
+            color: #333;
+            word-wrap: break-word;
+        }
+
+        .header {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 5px 30px;
+            background-color: white;
+            text-align: left;
+        }
+
+        .logo {
+            width: 5%;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+
+        .header-image {
+            width: 30%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            margin: 1rem 2rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 2rem;
+        }
+
+        .highlight {
+            background: #eee;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .image-container {
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #007bff;
+            color: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        ol {
+            li {
+                margin-bottom: 0.7rem;
+            }
+        }
+
+        .instruction-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Style for hidden image */
+        .hidden-image {
+            display: none;
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;margin-top: 0;">
+        <br>👉🏽<a href="https://github.com/WayToSucceed-Coding/Quote-Board-Template.git" target="_blank" class="">Open Template</a>
+    </p>
+    <div class="container">
+
+        <h1>Quote Board App</h1>
+        <p style="font-size: 1.5rem;text-align: left;">
+          In this project, you'll build a Quote Board app that features a text input area for entering quotes and a save functionality that exports your quote as a PNG image.
+        </p>
+        
+        
+
+       
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>
+                Step 1: Understand the Template Code
+            </b>
+
+            </b>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>
+                Open the provided template file <b>main.py</b> in your <b>QuoteBoardApp</b> folder
+            </li>
+            <li>
+                The template already includes:
+                <ul>
+                    <li>Basic imports for <b>App, FloatLayout, Button, Popup, BoxLayout</b></li>
+<li><b>QuoteBoardApp</b> class with <b>build()</b> method</li>
+<li>"Save Quote Board" button positioned in the center</li>
+<li>Empty <b>save_board()</b> method with popup structure</li>
+                </ul>
+            </li>
+        </ul>
+
+        </p>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 2: Import TextInput Widget</b>
+
+        </p>
+
+        <ul style="font-size: 1.5rem;text-align: left;">
+          <li>
+            At the top of the file, add import: <b>from kivy.uix.textinput import TextInput</b>
+          </li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 3: Create Quote Text Input</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+           <li>Inside <b>build()</b> method, before creating <b>save_btn</b>, add: <b>self.quote_input = TextInput(hint_text="Type your quote here...", size_hint=(0.8, 0.2), pos_hint={'x':0.1, 'y':0.6})</b></li>
+<li>Add to layout: <b>self.layout.add_widget(self.quote_input)</b></li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 4: Bind Save Button</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Inside <b>build()</b> method, after creating <b> save_btn</b>, add: <b>save_btn.bind(on_press=self.save_board)</b></li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 5: Add Confirm Button to Popup</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>
+                Inside <b>save_board()</b> method, after creating <b>popup</b> and before <b>popup.open()</b>, add confirm button to box: <b>box.add_widget(btn)</b>
+            </li>
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 6: Create do_save Nested Function</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Inside <b>save_board()</b> method, after creating <b>popup</b> and before adding <b>btn</b> to <b>box</b>, define: <b>def do_save(instance):</b></li>
+<li>Inside <b>do_save()</b>, export quote input as image: ** self.quote_input.export_to_png("quote_board.png")**</li>
+<li>Close the popup: ** popup.dismiss()**</li>
+
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 7: Bind Confirm Button</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>
+                Inside <b>save_board()</b> method, after defining <b>do_save</b> function and before adding <b>btn</b> to <b>box</b>, add: <b>btn.bind(on_press=do_save)</b>
+            </li>
+        </ul>
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 8: Test Your Quote Board App</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Run your app using <b>python main.py</b></li>
+<li>Type a quote in the text input area</li>
+<li>Click "Save Quote Board" button</li>
+<li>Click "Confirm Save" in the popup</li>
+<li>Check your project folder for <b>quote_board.png</b> file</li>
+        </ul>
+
+
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 9: Create Executable (Optional)</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Open Terminal in your project folder</li>
+<li>Run: <b>pyinstaller --onefile --windowed --name QuoteBoardApp --hidden-import=win32timezone main.py</b></li>
+<li>Find your executable in the <b>dist</b> folder</li>
+        </ul>
+
+
+        
+
+        
+
+      
+        
+
+
+
+       
+       
+    
+
+
+
+        <!-- <br><img style="width: 60%;" src="./images/Image_28.png" alt="" class=""> -->
+
+        <div style="display: flex; justify-content: center;margin-bottom: 2%; gap: 10%;">
+            <a href="https://waytosucceed.github.io/PY_projectshare/" target="_blank" class="button">👉 STEPS FOR
+                SUBMITTING PROJECT</a>
+            <!-- <a href="https://github.com/WayToSucceed-Coding/Class-40-Project-Template.git" target="_blank"
+                class="button">👉 CLICK TO GET IMAGES</a> -->
+        </div>
+        <div style="text-align: left;">
+            <button class="button" id="showImageBtn">Sample Output</button>
+        </div>
+
+        <!-- Hidden Images -->
+
+        <img style="width: 60%;" src="1.gif" alt="Sample GIF" id="sampleImage1" class="hidden-image">
+
+    </div>
+
+    <script>
+        // Get the image and button elements
+
+        var image1 = document.getElementById("sampleImage1");
+
+        var button = document.getElementById("showImageBtn");
+
+        // When the user clicks the button, toggle the visibility of both images
+        button.onclick = function () {
+            if (image1.style.display === "none" || image1.style.display === "") {
+
+                image1.style.display = "block"; // Show the second image
+            } else {
+
+                image1.style.display = "none"; // Hide the first image
+                // Hide the second image
+            }
+        }
+    </script>
+
+</body>
+
+</html>
